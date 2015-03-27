@@ -12,7 +12,7 @@ I was going to built the frame of the tooth out of wire. I needed to print the d
 I had to present some **structure** within the tooth, so I can later be able to line up the pages. I used a [GIMP script](http://members.optusnet.com.au/~charles57/GIMP/randomlines.html) to create **random lines**.
 
 
-<a href="http://s76.photobucket.com/user/paign10/media/tooth-pages_zpsqqda4ees.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/tooth-pages_zpsqqda4ees.jpg" border="0" align="left" width="310" alt=" photo tooth-pages_zpsqqda4ees.jpg" hspace="10"/></a>
+<a href="http://s76.photobucket.com/user/paign10/media/tooth-pages_zpsqqda4ees.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/tooth-pages_zpsqqda4ees.jpg" border="0" align="left" width="320" alt=" photo tooth-pages_zpsqqda4ees.jpg" hspace="10"/></a>
 
 I used [PosteRazor](http://askubuntu.com/questions/18698/printing-a-poster-over-several-sheets-of-paper) to **split** the tooth in multiple pages. To install, run the following command in your terminal:
 ```bash
