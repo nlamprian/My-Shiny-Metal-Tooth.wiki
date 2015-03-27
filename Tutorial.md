@@ -1,0 +1,52 @@
+You probably already know what this project is about, so let's get right on it.
+
+> The whole project was developed under Linux/Ubuntu.
+
+
+<a href="http://s76.photobucket.com/user/paign10/media/tooth_zps23hyz6ry.png.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/tooth_zps23hyz6ry.png" border="0" height="250" alt=" photo tooth_zps23hyz6ry.png" align="right"/></a>
+
+First things first. We need a design for the tooth. I sketched the tooth in **GIMP**. Take a look at `design/tooth.xcf`. The **paths** are available, so you can **modify** the tooth directly, if you like.
+
+I was going to built the frame of the tooth out of wire. I needed to print the design in 1:1 scale, so I can use it as a reference as I bend the wire. But the output was over a meter tall, so I'd have to print it over **multiple A4 pages**. This process involved the following steps:
+
+I had to present some **structure** within the tooth, so I can later be able to line up the pages. I used a [GIMP script](http://members.optusnet.com.au/~charles57/GIMP/randomlines.html) to create **random lines**.
+
+
+<a href="http://s76.photobucket.com/user/paign10/media/tooth-pages_zpsqqda4ees.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/tooth-pages_zpsqqda4ees.jpg" border="0" align="left" width="320" alt=" photo tooth-pages_zpsqqda4ees.jpg" hspace="10"/></a>
+
+I used [PosteRazor](http://askubuntu.com/questions/18698/printing-a-poster-over-several-sheets-of-paper) to **split** the tooth in multiple pages. To install, run the following command in your terminal:
+```bash
+sudo apt-get install posterazor
+```
+
+When configuring **PosteRazor**, you'll have to take into account the **borders** of your own printer. PosteRazor will consider them and avoid placing anything within those areas. Later, you'll have to cut the created "frame" from each page. Also, give a **5-10 mm** overlap, so you can make the alignment easier.
+
+The picture I created had the dimensions of the window behind which the tooth would sit. So there is a lot of empty space. As a result, PosteRazor outputted a few **blank pages**. To remove those pages, I used `pdftk`. To install, run:
+
+```bash
+sudo apt-get install pdftk
+```
+Then execute the following command:
+```bash
+pdftk <your-file-from-posterazor>.pdf cat 6-7 10-11 14-15 output <output-file>.pdf
+```
+
+I had to print 6 pages, so I included the numbers showing above. Specify your own page ranges with dashes, and separate them with spaces.
+
+<a href="http://s76.photobucket.com/user/paign10/media/tooth-4_zpsz9ljqcfz.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/tooth-4_zpsz9ljqcfz.jpg" border="0" alt=" photo tooth-4_zpsz9ljqcfz.jpg"/></a>
+
+Now it's time to actually **build** the **frame**. I used **5 mm thick anodized wire** which I bent by hand. I spent quite a few hours on this. Truth be told, if I had a CNC in my hands, I would just send the file to it without second thought. But on the other hand, I wouldn't say this process was a waste of time. Working this way, you come to appreciate specific properties of the material at hand which helps you build intuition.
+
+<a href="http://s76.photobucket.com/user/paign10/media/tooth-5_zpspvym5tax.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/tooth-5_zpspvym5tax.jpg" border="0" alt=" photo tooth-5_zpspvym5tax.jpg"/></a>
+
+<a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150327115802566_zpssrgmuz8v.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150327115802566_zpssrgmuz8v.jpg" border="0" align="right" hspace="10" height="200" alt=" photo Pixlr_20150327115802566_zpssrgmuz8v.jpg"/></a>
+
+Obviously there are many ways you can **bend wire**. The tools I used were a **dremel**, a **vice**, **tongue and groove joint pliers**, a piece of **copper pipe**, a **hammer**, and a **marker**. I placed the pipe around the wire, and then I would press against the vice to create step by step the curves. The pliers and hammer would come later to fix the spots where the use of the pipe was no longer an option. I used the dremel to cut the pieces and create notches on the really small curvatures where the wire was able to bend enough.
+
+After the frame was formed, the pieces were **welded** together. Then I **sanded** the frame, **cleaned** it from any lipids with **nitro thinner**, and **spray painted** with green paint.
+
+Now it's time for the **electronics**. I'm going to use **EL wire** for the lighting of the sign. **Currently I'm waiting for the EL wire to arrive.** It would be nice to add some fading effects, but since I haven't worked with triacs before and I don't have any in my hands, I won't bother implementing this.
+
+I'll add a **DS1307 RTC** module for timekeeping and calculate **sunset times**, so the sign can operate autonomously. I'll probably use an **ATTiny85**, but I'll have to investigate this. If I have to create libraries from scratch, I'll just use a spare Arduino Leonardo I happen to have.
+
+To be continued...
