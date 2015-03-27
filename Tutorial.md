@@ -41,9 +41,11 @@ Now it's time to actually **build** the **frame**. I used **5 mm thick anodized 
 
 <a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150327115802566_zpssrgmuz8v.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150327115802566_zpssrgmuz8v.jpg" border="0" align="right" hspace="10" height="200" alt=" photo Pixlr_20150327115802566_zpssrgmuz8v.jpg"/></a>
 
-Obviously there are many ways you can **bend wire**. The tools I used were a **dremel**, a **vice**, **tongue and groove joint pliers**, a piece of **copper pipe**, a **hammer**, and a **marker**. I placed the pipe around the wire, and then I would press against the vice to create step by step the curves. The pliers and hammer would come later to fix the spots where the use of the pipe was no longer an option. I used the dremel to cut the pieces and create notches on the really small curvatures where the wire was able to bend enough.
+Obviously there are many ways you can **bend wire**. The tools I used were a **dremel**, a **vice**, **tongue and groove joint pliers**, a piece of **copper pipe**, a **hammer**, and a **marker**. I placed the pipe around the wire, and then I would press against the vice to create step by step the curves. The pliers and hammer would come later to fix the spots where the use of the pipe was no longer an option. I used the dremel to cut the pieces and create notches on the really small curvatures where the wire was not able to bend enough.
 
 After the frame was formed, the pieces were **welded** together. Then I **sanded** the frame, **cleaned** it from any lipids with **nitro thinner**, and **spray painted** with green paint.
+
+<hr>
 
 Now it's time for the **electronics**. I'm going to use **EL wire** for the lighting of the sign. **Currently I'm waiting for the EL wire to arrive.** It would be nice to add some fading effects, but since I haven't worked with triacs before and I don't have any in my hands, I won't bother implementing this.
 
