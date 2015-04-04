@@ -43,7 +43,7 @@ Now it's time to actually **build** the **frame**. I used **5 mm thick anodized 
 
 Obviously there are many ways you can **bend wire**. The tools I used were a **dremel**, a **vice**, **tongue and groove joint pliers**, a piece of **copper pipe**, a **hammer**, and a **marker**. I placed the pipe around the wire, and then I would press against the vice to create step by step the curves. The pliers and hammer would come later to fix the spots where the use of the pipe was no longer an option. I used the dremel to cut the pieces and create notches on the really small curvatures where the wire was not able to bend enough.
 
-After the frame was formed, the pieces were **welded** together. Then I **sanded** the frame, **cleaned** it from any lipids with **nitro thinner**, and **spray painted** with green paint.
+After the frame was formed, the pieces were **welded** together. Then I **sanded** the frame, **cleaned** it from any lipids with **nitro thinner**, and **spray painted** with green paint. At least that's what I did the first time. Due to the galvanizing, the paint wasn't able to stick to the metal. So, I had to do it all over again. I used the dremel to remove most of the paint. I cleaned the frame once more with nitro thinner. Then I applied a layer of **Zinc-Aluminum spray**. Its use is for regalvanization and/or **primer** (if interested, its color is silver and you can leave it as is). I let it cure for a day, and then painted it with the green spray.
 
 <hr>
 
