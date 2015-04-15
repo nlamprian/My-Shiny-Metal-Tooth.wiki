@@ -49,11 +49,17 @@ After the frame was formed, the pieces were **welded** together. Then I **sanded
 
 <a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150412125452721_zpsyrvxpyxj.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150412125452721_zpsyrvxpyxj.jpg" border="0" hspace="10" align="right" height="300" alt=" photo Pixlr_20150412125452721_zpsyrvxpyxj.jpg"/></a>
 
-Now it's time for the **electronics**. I used **EL wire** for the lighting of the sign... green color for the "tooth part"-whatever, and blue color for the neuron. EL Wire works with AC. So, I have an inverter for each of the two parts of the tooth. I also wanted to add some lighting effects on the sign, but I didn't have access nor experience with triacs. So, I thought about controlling the input of the inverters. With my limited knowledge and understanding of power electronics, my belief was that there shouldn't be a problem. But just in case, I **PWMed** only one of the inverters, so if anything happens to that inverter, I can load everything on the other. And it works so far!
+Now it's time for the **electronics**. I used **EL wire** for the lighting of the sign... green color for the "tooth part"-whatever, and blue color for the neuron. EL Wire works with AC. So, I have an inverter for each of the two parts of the tooth. I also wanted to add some lighting effects on the sign, but I didn't have access nor experience with triacs. So, I thought about controlling the input of the inverters. With my limited knowledge and understanding of power electronics, my belief was that there shouldn't be a problem. But just in case, I **PWMed** only one of the inverters, so if anything happens to that inverter, I could load everything on the other. And it works so far!
 
-EL Wire is very... I mean veeeeeerrry convenient. It bends really easy and you can apply it just about anywhere. The one unfortunate thing about it is that it's not that bright. To give you an idea, the 5 m length wires, I got, consumed only 0.7 W of power. So, in a bright area, it's not going to be noticeable.
+EL Wire is very... I mean veeeeeerrry convenient. It bends really easy and you can apply it just about anywhere. The one unfortunate thing about it is that it's not that bright. To give you an idea, the 5 m length wires, I got, consumed only 0.7 W of power. So, in a bright area, it's not going to be noticeable. One last thing about EL Wire is their inverters. They work at audible frequencies, and so they produce noise. You have to take measures to cover that noise.
 
 I used a **DS1307 RTC** module for timekeeping and the [TimeLord](http://swfltek.com/arduino/timelord.html) library to calculate **sunset times**, so the sign can operate autonomously. The TimeLord library is not that accurate, but that's not critical in this application.
 
+<a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150414211357150_zpsue09p9w6.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150414211357150_zpsue09p9w6.jpg" border="0" align="left" width="400" hspace="10" alt=" photo Pixlr_20150414211357150_zpsue09p9w6.jpg"/></a>
+
 I thought about using an **ATTiny85** for the brains of the system, but it wasn't time for experimentation. I wanted to get done with it. Instead I used and **got rid of** one of the `crappy` **Borderless Electronics** boards I had. This is a failed clone of the **Arduino Leonardo**.
+
+Power for both the Arduino and the EL Wire comes from just a 12 V power supply. Any one will do, since the power consumption is minimal.
+
+
 
