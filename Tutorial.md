@@ -57,9 +57,17 @@ I used a **DS1307 RTC** module for timekeeping and the [TimeLord](http://swfltek
 
 <a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150414211357150_zpsue09p9w6.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150414211357150_zpsue09p9w6.jpg" border="0" align="left" width="300" hspace="10" alt=" photo Pixlr_20150414211357150_zpsue09p9w6.jpg"/></a>
 
-I thought about using an **ATTiny85** for the brains of the system, but it wasn't time for experimentation. I wanted to get done with it. Instead I used and **got rid of** one of the `crappy` **Borderless Electronics** boards I had. This is a failed clone of the **Arduino Leonardo**.
+I thought about using an **ATTiny85** for the brains of the system, but it wasn't time for experimentation. I wanted to get done with it. Instead I used, and **got rid of**, one of the `crappy` **Borderless Electronics** boards I had. This is a failed clone of the **Arduino Leonardo**. Then I built a shield to host the driver electronics and distribute power. Power, for both the Arduino and the EL Wire, comes from just a 12 V power supply. Any one will do, since the power consumption is minimal. You can see the schematic built below.
 
-Power for both the Arduino and the EL Wire comes from just a 12 V power supply. Any one will do, since the power consumption is minimal.
+<a href="http://s76.photobucket.com/user/paign10/media/schematic_zpsk1bbodad.png.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/schematic_zpsk1bbodad.png" border="0" alt=" photo schematic_zpsk1bbodad.png"/></a>
 
+Then it was time for programming. I've programmed the sign to turn on at sunset, and turn off by 11:00 PM. The code as is can support turn off times up to 11:59 PM. As mentioned above, one of the inverters (the one for the neuron) is PWMed. That means visual effects can be applied. I've set it to pick randomly between 3 variations. With 50% probability, the neuron stays on for 20 s. With 25% probability, the neuron blinks for 20 s. And with the last 25% probability, the neuron fades in and out for 20 s.
 
+<div><a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150414215519552_zpsevjchc6z.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150414215519552_zpsevjchc6z.jpg" border="0" align="left" width="230" hspace="10" alt=" photo Pixlr_20150414215519552_zpsevjchc6z.jpg"/></a></div>
+
+When it's time for deployment, remember to comment out the `DEBUG` flag. In debugging mode, I'm using `Serial` to print status information. Apparently, upon reset, Arduino Leonardo needs to communicate with the other side for the Serial to be initialized. If the Leonardo is not connected to a computer, the board will get stuck within `setup`.
+
+<div><a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150415211746673_zpsk0dzofzx.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150415211746673_zpsk0dzofzx.jpg" border="0" align="right" width="300" hspace="10" alt=" photo Pixlr_20150415211746673_zpsk0dzofzx.jpg"/></a></div>
+
+Finally, I put everything in an enclosure, making sure to cover any dangerous or sensitive parts with some plastic sheet. I hung the sign with two strings, and covered the strings and cables with cylinders I fashioned from a piece of cloth. And that was it. The sign works perfectly. Though, the light could be stronger. And yet, overall the result is really sweet.
 
