@@ -55,6 +55,5 @@ EL Wire is very... I mean veeeeeerrry convenient. It bends really easy and you c
 
 I used a **DS1307 RTC** module for timekeeping and the [TimeLord](http://swfltek.com/arduino/timelord.html) library to calculate **sunset times**, so the sign can operate autonomously. The TimeLord library is not that accurate, but that's not critical in this application.
 
-I thought about using an **ATTiny85** for the brains of the system, but it's wasn't time for experimentation. I wanted to get done with it. Instead I used and **got rid of** one of the crappy Borderless Electronics boards I had. This is failed clone of the **Arduino Leonardo**.
+I thought about using an **ATTiny85** for the brains of the system, but it wasn't time for experimentation. I wanted to get done with it. Instead I used and **got rid of** one of the `crappy` **Borderless Electronics** boards I had. This is a failed clone of the **Arduino Leonardo**.
 
-To be continued...
