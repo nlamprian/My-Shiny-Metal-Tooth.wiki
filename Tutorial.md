@@ -59,7 +59,7 @@ I used a **DS1307 RTC** module for timekeeping and the [TimeLord](http://swfltek
 
 <a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150414211357150_zpsue09p9w6.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150414211357150_zpsue09p9w6.jpg" border="0" align="left" width="300" hspace="10" alt=" photo Pixlr_20150414211357150_zpsue09p9w6.jpg"/></a>
 
-I thought about using an **ATTiny85** for the brains of the system, but it wasn't time for experimentation. I wanted to get done with it. Instead I used, and **got rid of**, one of the `crappy` **Borderless Electronics** boards I had. This is a failed clone of the **Arduino Leonardo**. Then I built a shield to host the driver electronics and distribute power. Power, for both the Arduino and the EL Wire, comes from just a 12 V power supply. Any one will do, since the power consumption is minimal. You can see the schematic built below.
+I thought about using an **ATTiny85** for the brains of the system, but it wasn't time for experimentation. I wanted to get done with it. Instead I used, and **got rid of** one of the `crappy` **Borderless Electronics** boards I had. This is a failed clone of the **Arduino Leonardo**. Then I built a shield to host the driver electronics and distribute power. Power, for both the Arduino and the EL Wire, comes from just a 12 V power supply. Any one will do, since the power consumption is minimal. You can see the schematic built below.
 
 <a href="http://s76.photobucket.com/user/paign10/media/schematic_zpsk1bbodad.png.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/schematic_zpsk1bbodad.png" border="0" alt=" photo schematic_zpsk1bbodad.png"/></a>
 
