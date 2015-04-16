@@ -71,5 +71,5 @@ When it's time for deployment, remember to comment out the `DEBUG` flag. In debu
 
 <div><a href="http://s76.photobucket.com/user/paign10/media/Pixlr_20150415211746673_zpsk0dzofzx.jpg.html" target="_blank"><img src="http://i76.photobucket.com/albums/j16/paign10/Pixlr_20150415211746673_zpsk0dzofzx.jpg" border="0" align="right" width="300" hspace="10" alt=" photo Pixlr_20150415211746673_zpsk0dzofzx.jpg"/></a></div>
 
-Finally, I put everything in an enclosure, making sure to cover any dangerous or sensitive parts with some plastic sheet. I hung the sign with two strings, and covered the strings and cables with cylinders I fashioned from a piece of cloth. And that was it. The sign works perfectly. Though, the light could be stronger. And yet, overall the result is really sweet.
+Finally, I put everything in an enclosure, making sure to cover any dangerous or sensitive parts with some plastic sheet. I hung the sign with two strings, and covered the strings and cables with cylinders I fashioned from a piece of fabric. And that was it. The sign works perfectly. Though, the light could be stronger. And yet, overall the result is really sweet.
 
